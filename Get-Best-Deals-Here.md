@@ -18,4 +18,4 @@ It is the best site for you. Because on this website you can find all deals with
 So these are the some best website which is very helpful to get a heavy discount on any product in any season.
 
 
-<a rel="dofollow" href="http://www.functravel.com/">Cheap Flights</a>
+
